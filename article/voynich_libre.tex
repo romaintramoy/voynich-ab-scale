@@ -17,20 +17,20 @@
 
 \title{\textbf{How Large Is the Currier A/B Difference?\\The Answer Depends on the Assumed Writing System}}
 \author{Romain Tramoy\\\small Independent researcher, aged 20, France}
-\date{\small Draft of 23 December 2026\\[4pt]\emph{The research and the text were produced primarily by an AI system under the author's direction; see ``Use of Artificial Intelligence''.}}
+\date{\small Version 1.1, 24 December 2026\\[4pt]\emph{The research and the text were produced primarily by an AI system under the author's direction; see ``Use of Artificial Intelligence''.}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-\noindent The pages of the Voynich manuscript fall into two statistical groups, known as Currier's ``languages'' A and B. That they differ is well established, but not whether the difference is large. We place it on a scale built from medieval manuscripts, using a distance that compares how words are built sign by sign. The main contrast is between herbal pages of hand~1 (A) and herbal pages of hand~2 (B). Its distance is 0.208 (95\% interval 0.182--0.251). By a rule fixed before the measurement, it has not been shown to exceed 95\% of the distances between manuscripts in the same language. Its position depends on the writing system assumed. With the medieval texts as written, it is smaller than all 375 distances between languages in our sample; when they are re-encoded with a verbose cipher, it is larger than all 375. We also measure how far a published cipher, the Naibbe cipher, must be altered to give differences as large as those between sections written by one hand. Unaltered, it never does so in 693 trials. Clear shifts in the use of its tables, or a change of about eight letters of its key, can be enough. None of these results deciphers the manuscript or shows whether it is enciphered.
+\noindent The pages of the Voynich manuscript fall into two statistical groups, known as Currier's ``languages'' A and B. That they differ is well established, but not whether the difference is large. We place it on a scale built from medieval manuscripts, using a distance that compares how words are built sign by sign. The main contrast is between herbal pages of hand~1 (A) and herbal pages of hand~2 (B). Its distance is 0.208 (95\% interval 0.182--0.251). By a rule fixed before the measurement, it has not been shown to exceed 95\% of the distances between manuscripts in the same language; the rule detects only large differences, so this is weak evidence. Its position depends on the writing system assumed. With the medieval texts as written, it is smaller than all 375 distances between languages in our sample; when they are re-encoded with a verbose cipher, it is larger than all 375. We also measure how far a published cipher, the Naibbe cipher, must be altered to give differences as large as those between sections written by one hand. Unaltered, it never does so in 693 trials. Clear shifts in the use of its tables, or a change of about eight letters of its key, can be enough. The change its author proposes for moving from B-like to A-like output gives at most 0.112, about half the A/B difference. None of these results deciphers the manuscript or shows whether it is enciphered.
 \end{abstract}
 
 \section{Introduction}
 
 The Voynich manuscript (Yale University, Beinecke MS~408) is an illustrated book in an unknown script that nobody has convincingly read. In 1976 Prescott Currier reported that its pages fall into two groups with different sign and word statistics. He called them ``languages'' A and B, and in the herbal section he linked each to a different handwriting \citep{Currier:76}.
 
-The difference has been confirmed several times since, for instance from ratios between pairs of characters \citep{Parisel:26}. Its cause is disputed. \citet{Lindemann:20} mention different dialects, or one dialect with a slightly different encoding. \citet{Zhang:26} show that a second cipher key could explain it. \citet{Kugelmass:26} argues against reading A and B as two people or two languages. \citet{Parisel:26} lists several mechanisms and concludes: ``We cannot distinguish among these on the present evidence.''
+The difference has been confirmed several times since, for instance from ratios between pairs of characters \citep{Parisel:26}. Its cause is disputed. \citet{Lindemann:20} mention different dialects, or one dialect with a slightly different encoding. \citet{Greshko:26} hypothesises one cipher used differently by different scribes, on different topics or languages. \citet{Zhang:26} show that a second cipher key could explain it. \citet{Kugelmass:26} argues against reading A and B as two people or two languages. \citet{Parisel:26} lists several mechanisms and concludes: ``We cannot distinguish among these on the present evidence.''
 
 One simpler question comes first: is the difference large? A test can show that two groups differ without saying whether they differ as two copies of similar books do, or as Latin and French do. That requires a scale made of texts whose origin is known. We found no earlier study that places A and B on such a scale.
 
@@ -46,12 +46,12 @@ We compare four groups: herbal pages of hand~1 in language~A (24 bifolia, 7,938 
 
 \section{Method}
 
-\paragraph{Distance.} We compare how words are built, not which words occur. A model predicts each sign of a word from the two before it, with markers for the start and end of the word and smoothing after \citet{Witten:91}. Let $H(X\mid Y)$ be the mean number of bits per sign needed to encode test words of $X$ with the model trained on $Y$. Then
+\paragraph{Distance.} We compare how words are built, not which words occur. A model predicts each sign of a word from the two before it, with two start markers and one end marker, which is predicted like a sign. Smoothing follows \citet{Witten:91}: contexts of two, one and zero signs are interpolated in turn, down to a uniform distribution over the signs of both texts. Let $H(X\mid Y)$ be the mean number of bits per sign needed to encode test words of $X$ with the model trained on $Y$. Then
 \begin{align*}
   C &= \tfrac12\left[H(X\mid Y)+H(Y\mid X)\right],\\
   O &= \tfrac12\left[H(X\mid X)+H(Y\mid Y)\right],
 \end{align*}
-and $\Drel=(C-O)/O$. It is close to zero when each text is predicted as well by the other's model as by its own. Related measures have been used to compare languages and their historical varieties \citep{Juola:98,Gamallo:17,Pichel:18}. Every model is trained on 500 words and tested on 250 from other bifolia (or, for CATMuS, other blocks of 125 words), averaged over 20 divisions (4 for the scale). In an earlier draw of pairs from the same collection, $\Drel$ separated pairs in the same language from pairs in different languages with an AUC of 0.985 (95\% interval 0.967--0.997).
+and $\Drel=(C-O)/O$. It is close to zero when each text is predicted as well by the other's model as by its own. Related measures have been used to compare languages and their historical varieties \citep{Juola:98,Gamallo:17,Pichel:18}. Every model is trained on 500 words and tested on 250 from other bifolia (or, for CATMuS, other blocks of 125 words), averaged over 20 divisions (4 for the scale). A division assigns whole units at random to a training pool and a test pool, in a ratio of about two to one, and draws the words from each pool without replacement. Each of the 2,000 bootstrap replicates repeats the 20 divisions on resampled units. In an earlier draw of pairs from the same collection, $\Drel$ separated pairs in the same language from pairs in different languages with an AUC of 0.985 (95\% interval 0.967--0.997).
 
 \paragraph{Writing system.} Voynich words are more predictable, sign by sign, than words in ordinary European texts \citep{Lindemann:20}, and $\Drel$ depends on this. We therefore built two further versions of the scale by re-encoding the medieval texts until bits per sign, number of signs and mean word length came close to those of the whole Voynich text. Re-encoding~1 abbreviates words, then writes rarer letters with two signs. Re-encoding~2 replaces groups of one or two letters from several tables, in the spirit of the Naibbe cipher \citep{Greshko:26} but without its tables. Both were chosen on these three quantities, before any Voynich distance was measured. We do not claim that the manuscript was produced in either way.
 
@@ -107,6 +107,8 @@ With the published table and procedure, none of the 693 pairs reaches the lower 
 
 Preferences need not follow the sections. Scribal habits that vary from one bifolium to the next were suggested by Greshko and have been simulated for long-range correlations \citep{Untoasted:26}. In books simulated with the same bifolium sizes as the manuscript, strong habits of this kind reached the lower bound of V1 in 4 to 6\% of cases and that of V2 in less than 1\%. V1, which rests on three pharmaceutical bifolia, is thus the weaker of the two.
 
+\citet{Greshko:26} also gives a way to move his cipher from B-like towards A-like output with the same tables: exchange the most used table with one of the secondary ones, drop one of the least used, and always write an isolated \emph{n} as \emph{daiin}. We applied these three changes to the second text of each of the 693 pairs. This test was added after version~1.0 of this paper, when all Voynich distances were known. The median distance is 0.059 in the same language and 0.068 between languages, and the maximum is 0.112. No pair reaches the lower bound of the A/B contrast (0.182). Greshko presents the recipe as approximating some of the differences, with tables not optimised for it, so this measures how far it goes and does not refute his hypothesis. The larger shifts in table preferences in Table~\ref{tab:naibbe} are in the spirit of that hypothesis.
+
 These results constrain one published cipher. They do not exclude ciphers in general, and do not show whether the manuscript is enciphered.
 
 \section{Discussion}
@@ -129,12 +131,12 @@ V1 and V2 matter because hand and Currier language are constant within each. The
   \item The hands are those proposed by Davis, taken from the transliteration file. We did not check them, nor the transliteration, against images of the manuscript.
   \item The shares of pairs below V3 and the checks on V1 and V2 were computed after the result was known.
   \item A planned second study, meant to identify the cause of the differences, did not reach its required accuracy on known cases and was dropped.
-  \item We did not have access to the full text of \citet{Greshko:26}. We worked from its published tables, program and supplement; all 34,764 words of its sample ciphertext can be produced by our version.
+  \item Version~1.0 was written without the full text of \citet{Greshko:26}, and did not credit its hypothesis on the origin of A and B. This version corrects that. Our program was written from the published tables, program and supplement; all 34,764 words of the sample ciphertext can be produced by it.
 \end{itemize}
 
 \section{Conclusion}
 
-By the rule fixed in advance, the difference between Currier A and B in the herbal section has not been shown to exceed 95\% of the distances between medieval manuscripts in one language. Its position on the scale depends so strongly on the assumed writing system that no absolute reading is safe. A published cipher with a fixed table is too uniform to produce even the smaller differences within one hand, unless its use or its key changes. A useful next step would be to repeat the measurement on historical ciphertexts of known origin, written by known scribes, where the writing system is not an assumption.
+By the rule fixed in advance, the difference between Currier A and B in the herbal section has not been shown to exceed 95\% of the distances between medieval manuscripts in one language. With so few bifolia, the rule could only have detected a much larger difference (above about 0.45), so this does not show that A and B are close. Its position on the scale depends so strongly on the assumed writing system that no absolute reading is safe. A published cipher with a fixed table is too uniform to produce even the smaller differences within one hand, unless its use or its key changes. A useful next step would be to repeat the measurement on historical ciphertexts of known origin, written by known scribes, where the writing system is not an assumption.
 
 \section*{Use of Artificial Intelligence}
 
@@ -146,7 +148,7 @@ Checks were also carried out by the AI system. Distances were computed with two 
 
 \section*{Data and Code Availability}
 
-The source corpora are public: the ZL transliteration \citep{Zandbergen:ZL}, CATMuS Medieval \citep{Clerice:24} and the Naibbe tables \citep{Greshko:26}. Programs, protocols, derived tables and the record of deviations are available from the author on request. SHA-256 fingerprint of the final rule (\texttt{AMENDEMENT\_4.md}):\\
+The source corpora are public: the ZL transliteration \citep{Zandbergen:ZL}, CATMuS Medieval \citep{Clerice:24} and the Naibbe tables \citep{Greshko:26}. Programs, protocols, derived tables and the record of deviations are at \url{https://github.com/romaintramoy/voynich-ab-scale}. SHA-256 fingerprint of the final rule (\texttt{AMENDEMENT\_4.md}):\\
 {\footnotesize\texttt{8269bebf00e9ec047cee33ad67e1f355}\\\texttt{1639ea50df3411ce45d96f3a59eed08c}}
 
 \bibliographystyle{plainnat}
