@@ -1,0 +1,121 @@
+corpus,mise,textes,groupes,mesure,valeur,lo,hi
+homogene_catmus,contigue,16,16,temoin_moy,-0.00055,-0.00144,0.00026
+homogene_catmus,contigue,16,16,temoin_p95,0.0024,0.00091,0.00271
+homogene_catmus,contigue,16,16,simple_moy,0.02358,0.01329,0.03758
+homogene_catmus,contigue,16,16,simple_p95,0.08605,0.02775,0.09939
+homogene_catmus,contigue,16,16,pire_moy,0.0449,0.03083,0.06196
+homogene_catmus,contigue,16,16,pire_p95,0.12086,0.05046,0.12973
+homogene_catmus,contigue,16,16,gonfl_simple,0.02413,0.01404,0.03774
+homogene_catmus,contigue,16,16,facteur_simple,-43.01963,-454.67725,329.50111
+homogene_catmus,contigue,16,16,gonfl_pire,0.04545,0.0313,0.06214
+homogene_catmus,contigue,16,16,facteur_pire,-81.92836,-826.07129,538.49917
+homogene_herne,contigue,14,14,temoin_moy,-0.00015,-0.00133,0.0009
+homogene_herne,contigue,14,14,temoin_p95,0.00288,0.00125,0.00296
+homogene_herne,contigue,14,14,simple_moy,0.0219,0.00778,0.0451
+homogene_herne,contigue,14,14,simple_p95,0.13357,0.01998,0.16038
+homogene_herne,contigue,14,14,pire_moy,0.043,0.02955,0.06141
+homogene_herne,contigue,14,14,pire_p95,0.12965,0.04689,0.14635
+homogene_herne,contigue,14,14,gonfl_simple,0.02205,0.00735,0.04595
+homogene_herne,contigue,14,14,facteur_simple,-143.6445,-652.45392,502.0659
+homogene_herne,contigue,14,14,gonfl_pire,0.04315,0.02931,0.06223
+homogene_herne,contigue,14,14,facteur_pire,-282.06489,-1336.4042,1096.99545
+recueil_assemble,contigue,20,5,temoin_moy,5e-05,-0.00298,0.00225
+recueil_assemble,contigue,20,5,temoin_p95,0.00681,0.00108,0.00791
+recueil_assemble,contigue,20,5,simple_moy,0.0603,0.03827,0.08888
+recueil_assemble,contigue,20,5,simple_p95,0.11411,0.06769,0.11411
+recueil_assemble,contigue,20,5,pire_moy,0.09995,0.0709,0.13045
+recueil_assemble,contigue,20,5,pire_p95,0.15758,0.11913,0.15758
+recueil_assemble,contigue,20,5,gonfl_simple,0.06024,0.03852,0.08873
+recueil_assemble,contigue,20,5,facteur_simple,1132.75699,-537.80505,1132.75699
+recueil_assemble,contigue,20,5,gonfl_pire,0.0999,0.0688,0.13377
+recueil_assemble,contigue,20,5,facteur_pire,1877.63695,-913.15272,1877.63695
+recueil_reel,contigue,3,2,temoin_moy,-0.0003,,
+recueil_reel,contigue,3,2,temoin_p95,0.00042,,
+recueil_reel,contigue,3,2,simple_moy,0.02942,,
+recueil_reel,contigue,3,2,simple_p95,0.05685,,
+recueil_reel,contigue,3,2,pire_moy,0.05935,,
+recueil_reel,contigue,3,2,pire_p95,0.06934,,
+recueil_reel,contigue,3,2,gonfl_simple,0.02972,,
+recueil_reel,contigue,3,2,facteur_simple,-98.65228,,
+recueil_reel,contigue,3,2,gonfl_pire,0.05965,,
+recueil_reel,contigue,3,2,facteur_pire,-199.02482,,
+TOUS homogènes,contigue,30,30,temoin_moy,-0.00036,-0.00104,0.00033
+TOUS homogènes,contigue,30,30,temoin_p95,0.00271,0.00125,0.00296
+TOUS homogènes,contigue,30,30,simple_moy,0.02279,0.01295,0.03516
+TOUS homogènes,contigue,30,30,simple_p95,0.09939,0.0263,0.16038
+TOUS homogènes,contigue,30,30,pire_moy,0.04401,0.03336,0.05583
+TOUS homogènes,contigue,30,30,pire_p95,0.12973,0.05109,0.14635
+TOUS homogènes,contigue,30,30,gonfl_simple,0.02316,0.01323,0.03561
+TOUS homogènes,contigue,30,30,facteur_simple,-62.71458,-595.43765,523.56753
+TOUS homogènes,contigue,30,30,gonfl_pire,0.04438,0.0337,0.05606
+TOUS homogènes,contigue,30,30,facteur_pire,-121.10038,-1153.43073,986.21733
+TOUS recueils,contigue,23,5,temoin_moy,-8e-05,-0.00323,0.00234
+TOUS recueils,contigue,23,5,temoin_p95,0.00677,0.00102,0.00791
+TOUS recueils,contigue,23,5,simple_moy,0.05909,0.03565,0.08935
+TOUS recueils,contigue,23,5,simple_p95,0.11411,0.06504,0.11411
+TOUS recueils,contigue,23,5,pire_moy,0.09898,0.06964,0.13366
+TOUS recueils,contigue,23,5,pire_p95,0.15758,0.11558,0.15758
+TOUS recueils,contigue,23,5,gonfl_simple,0.05917,0.03662,0.08936
+TOUS recueils,contigue,23,5,facteur_simple,-729.45686,-729.45686,801.42779
+TOUS recueils,contigue,23,5,gonfl_pire,0.09907,0.06775,0.13649
+TOUS recueils,contigue,23,5,facteur_pire,-1221.88305,-1221.88305,1284.11784
+homogene_catmus,imposee,16,16,temoin_moy,-0.00068,-0.00154,0.00027
+homogene_catmus,imposee,16,16,temoin_p95,0.00301,0.00072,0.00323
+homogene_catmus,imposee,16,16,simple_moy,0.02095,0.01279,0.03141
+homogene_catmus,imposee,16,16,simple_p95,0.0731,0.02631,0.08421
+homogene_catmus,imposee,16,16,pire_moy,0.03843,0.02625,0.05271
+homogene_catmus,imposee,16,16,pire_p95,0.10287,0.0485,0.10355
+homogene_catmus,imposee,16,16,gonfl_simple,0.02163,0.01348,0.03244
+homogene_catmus,imposee,16,16,facteur_simple,-30.95568,-294.13317,211.85989
+homogene_catmus,imposee,16,16,gonfl_pire,0.03911,0.0268,0.05368
+homogene_catmus,imposee,16,16,facteur_pire,-56.77791,-539.04271,369.48106
+homogene_herne,imposee,14,14,temoin_moy,0.00052,-0.00066,0.0017
+homogene_herne,imposee,14,14,temoin_p95,0.00406,0.00213,0.00434
+homogene_herne,imposee,14,14,simple_moy,0.01929,0.0108,0.0313
+homogene_herne,imposee,14,14,simple_p95,0.07303,0.02453,0.08452
+homogene_herne,imposee,14,14,pire_moy,0.03697,0.02735,0.04878
+homogene_herne,imposee,14,14,pire_p95,0.0874,0.04356,0.09596
+homogene_herne,imposee,14,14,gonfl_simple,0.01877,0.01055,0.03038
+homogene_herne,imposee,14,14,facteur_simple,37.21513,-269.61926,393.88638
+homogene_herne,imposee,14,14,gonfl_pire,0.03646,0.02697,0.04828
+homogene_herne,imposee,14,14,facteur_pire,71.34128,-539.90179,845.9739
+recueil_assemble,imposee,20,5,temoin_moy,-0.00135,-0.00472,0.00195
+recueil_assemble,imposee,20,5,temoin_p95,0.00732,0.00016,0.00794
+recueil_assemble,imposee,20,5,simple_moy,0.07248,0.03729,0.10768
+recueil_assemble,imposee,20,5,simple_p95,0.12217,0.09305,0.12217
+recueil_assemble,imposee,20,5,pire_moy,0.09565,0.07158,0.11972
+recueil_assemble,imposee,20,5,pire_p95,0.13347,0.09961,0.13347
+recueil_assemble,imposee,20,5,gonfl_simple,0.07383,0.03696,0.11007
+recueil_assemble,imposee,20,5,facteur_simple,-53.64789,-513.97274,488.95038
+recueil_assemble,imposee,20,5,gonfl_pire,0.097,0.07125,0.1224
+recueil_assemble,imposee,20,5,facteur_pire,-70.79175,-629.39571,648.89754
+recueil_reel,imposee,3,2,temoin_moy,-0.00069,,
+recueil_reel,imposee,3,2,temoin_p95,0.00048,,
+recueil_reel,imposee,3,2,simple_moy,0.02689,,
+recueil_reel,imposee,3,2,simple_p95,0.05374,,
+recueil_reel,imposee,3,2,pire_moy,0.05504,,
+recueil_reel,imposee,3,2,pire_p95,0.07874,,
+recueil_reel,imposee,3,2,gonfl_simple,0.02758,,
+recueil_reel,imposee,3,2,facteur_simple,-38.91514,,
+recueil_reel,imposee,3,2,gonfl_pire,0.05573,,
+recueil_reel,imposee,3,2,facteur_pire,-79.65036,,
+TOUS homogènes,imposee,30,30,temoin_moy,-0.00012,-0.00087,0.00063
+TOUS homogènes,imposee,30,30,temoin_p95,0.00323,0.00218,0.00434
+TOUS homogènes,imposee,30,30,simple_moy,0.02018,0.0139,0.02772
+TOUS homogènes,imposee,30,30,simple_p95,0.08421,0.02705,0.08452
+TOUS homogènes,imposee,30,30,pire_moy,0.03775,0.02966,0.0477
+TOUS homogènes,imposee,30,30,pire_p95,0.10128,0.05314,0.10355
+TOUS homogènes,imposee,30,30,gonfl_simple,0.02029,0.01405,0.0279
+TOUS homogènes,imposee,30,30,facteur_simple,-169.37027,-882.41757,913.42295
+TOUS homogènes,imposee,30,30,gonfl_pire,0.03787,0.02965,0.04798
+TOUS homogènes,imposee,30,30,facteur_pire,-316.91222,-1628.06411,1776.2681
+TOUS recueils,imposee,23,5,temoin_moy,-0.00116,-0.00454,0.00224
+TOUS recueils,imposee,23,5,temoin_p95,0.00729,0.00016,0.00751
+TOUS recueils,imposee,23,5,simple_moy,0.07267,0.03811,0.10777
+TOUS recueils,imposee,23,5,simple_p95,0.12217,0.09292,0.12217
+TOUS recueils,imposee,23,5,pire_moy,0.09459,0.06948,0.12078
+TOUS recueils,imposee,23,5,pire_p95,0.13347,0.09831,0.13347
+TOUS recueils,imposee,23,5,gonfl_simple,0.07383,0.0377,0.10995
+TOUS recueils,imposee,23,5,facteur_simple,-62.81321,-998.46784,402.94302
+TOUS recueils,imposee,23,5,gonfl_pire,0.09575,0.06936,0.12214
+TOUS recueils,imposee,23,5,facteur_pire,-81.76315,-1420.9698,572.8573
