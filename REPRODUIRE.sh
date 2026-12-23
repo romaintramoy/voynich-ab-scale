@@ -19,6 +19,7 @@ $P scripts/08_mesure_finale.py
 $P double/mesure_finale.py --config double/config_projet.json
 echo "== 5. Code Naibbe, puis contrôles ajoutés après le résultat"
 $P cle_fixe/naibbe.py; $P cle_fixe/analyse.py; $P cle_fixe/robustesse.py
+$P cle_fixe/recette.py; $P cle_fixe/reglages.py --controle; $P cle_fixe/reglages.py --voynich; $P cle_fixe/manques.py
 $P contre_examen/04_faux_livres.py; $P contre_examen/05_verif_V1V2.py
 echo "== 6. Figure"
 $P article/figure_principale.py
