@@ -39,3 +39,19 @@ Pour V3 (A/B), part NON pondérée des 693 paires atteignant 0,181 : K0, H50, S,
 
 # Après contre-examen (contre_examen/RAPPORT.md, provisoire)
 Reproduction fidèle ; comparaison juste (0 livre sur 654 et 693 aux effectifs exacts) ; transcription, étiquettes et position n'expliquent pas V1 et V2. NOUVEAUTÉ À RÉDUIRE : voir etapes/AUDIT_INTERET.md. Limites : V1 repose sur 3 bifolios, des habitudes fortes PAR BIFOLIO l'imitent dans 4 à 6 % des livres (V2 : moins de 1 %) ; section confondue avec cahier et moment d'écriture ; échange alpha/beta3 non attribuable à l'auteur (source non lue).
+
+# Recette de Greshko, E13 (24/12/2026, après coup, une seule exécution)
+R = alpha<->beta3, sans gamma2, N isolé = daiin, sur le second texte. Même langue : médiane 0,059, 95e 0,068, max 0,078. Langues différentes : 0,068 / 0,090 / 0,112. Borne basse de V1 atteinte par 25 % et 74 % ; V2 : 0 % et 0,5 % ; V3 (A/B, 0,182) : 0 paire sur 693. Greshko dit lui-même que la recette n'approche que certaines différences.
+
+# Protocole 4 : un réglage des mêmes tables donne-t-il A, un autre B ? (24/12/2026, une seule exécution)
+Contrôle : 12/12 faux livres Naibbe acceptés (max 0,032), 12/12 livres aux signes permutés refusés (min 0,361).
+| distance au Voynich, bifolios non vus | A (seuil 0,093) | B (seuil 0,133) |
+|---|---|---|
+| L, fréquences de lettres libres | 0,204 (0,188 à 0,248) : non | 0,112 (0,083 à 0,144) : oui |
+| T, vrais textes | 0,292 (0,268 à 0,312) : non | 0,136 (0,104 à 0,162) : non, de peu |
+| évaluation favorable, L / T | 0,211 / 0,287 | 0,096 / 0,115 |
+| réglage publié K0 (médiane) | 0,290 | 0,141 |
+| recette R de Greshko (médiane) | 0,322 | 0,190 |
+Selon la règle : NON, et ferme pour cette mesure, car A échoue aussi dans l'évaluation favorable. Même le meilleur des 10 partages (0,188) dépasse la borne haute de V1 (0,144).
+Portée : seuls les poids des tables, la part de lettres seules et le texte varient. Le contenu des tables, la recette et l'ordre des cartes ne sont pas ajustés. Tables construites sur B : B est favorisé. B n'a que 5 bifolios. La recherche locale peut manquer un meilleur réglage, mais elle retrouve les 12 faux.
+Après coup (E16) : mots impossibles avec ces tables, 28 % dans A et 23 % dans B ; dans A surtout s, o, dol, r, dor, d, chodaiin, choty. Entre moitiés d'un même groupe : environ 0.
