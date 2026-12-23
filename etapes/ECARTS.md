@@ -1,0 +1,15 @@
+# Écarts au protocole figé
+E1 (avant tout calcul) : herbier 3B (532 mots) et étoiles 3A (747 mots, 2 pages) ne permettent pas 500+250 mots. V4 et V5 sont mesurés à 250+125 mots, et la calibration est refaite à cette taille pour eux seuls.
+E2 (avant toute calibration) : 83 mots EVA contenant une apostrophe (signe rare noté c'y, etc.) sont exclus comme les autres signes rares. Le protocole ne le disait pas. Trouvé par la réécriture indépendante.
+E3 (avant toute calibration) : dans CATMuS/CoReMA, la ponctuation interne sépare désormais les mots (« otras/Razoñs ») au lieu d'être effacée, ce qui collait deux mots. Apostrophes et tirets restent effacés. Trouvé par la réécriture indépendante.
+E4 (avant toute calibration) : les signes d'abréviation codés en zone privée Unicode (MUFI, catégorie Co) sont gardés comme signes ; Herne : mot coupé par tiret en fin de ligne recollé.
+E5 (décidé avant lecture de la calibration) : exclus de l'échelle CATMuS : « Paris, Mazarine, 1553 » (même manuscrit que BnF fr. 1553, transcrit deux fois) ; paires C1 « fortes » de même œuvre (controle_temoins/paires_meme_oeuvre.csv), à part car le texte y est commun ;
+  les 18 imprimés sont gardés en principal (protocole) et retirés en variante « sans imprimés ». Manuscrits aux étiquettes douteuses (esp. 37, esp. 65, CCC 041, ÖNB 12.905) retirés dans une variante « étiquettes sûres ».
+E6 : CoReMA : 40 livres sur 44 ont plusieurs mains. CoReMA ne peut donc pas être un témoin de copiste ; il n'est qu'un test externe « autre livre, même langue ».
+E7 : samples.txt (fichier d'extraits, pas un manuscrit) retiré des livres CoReMA. Trouvé par l'audit.
+E8 (avant toute sortie de calibration) : calcul allégé, au plus 60 paires par langue (C1) et par couple de langues (C2), tirage fixé. Chaque langue ou couple pesait déjà le même poids, l'estimation reste la même, avec un peu plus de bruit. Raison : la première version saturait la mémoire et a coïncidé avec deux coupures de session.
+- E9 (avant toute distance Voynich mesurée ici). L'amendement 2 cite Masciopinto h10, « main+langue 3 à 4 fois la section ». Ce rapport ne vaut que pour le contraste intra-cahier Q15 (0,072). Pour les contrastes les plus proches de V1 et V2 (0,117 et 0,169, le second sur trois sections), ses chiffres donnent 1,9 et 1,3. L'attente tirée de la littérature était surestimée.
+
+- E10 (23/12/2026, après le résultat principal). Le protocole 3 (code à clé fixe) a été ajouté après avoir vu V1, V2 et le résultat sur deux codes simplifiés. Il est annoncé ainsi dans l'article.
+- E11. PROTOCOLE_3 (figé, non modifié) présente l'échange alpha/beta3 (variante X) comme une « idée de l'auteur pour A ». Source non trouvée (dépôt, supplément, fils 4848 et 5081 ; article non lu, erreur 403). Rien ne doit être attribué à l'auteur. X est retiré de la version courte.
+- E12. La version longue de l'article décrit une échelle de 1229 paires (seuil 0,325) ; la règle finale utilise celle de codage/ (318 paires C1, 375 C2, œuvres communes exclues, seuil 0,323). La version courte décrit la bonne. À corriger dans la version longue si elle est reprise.
